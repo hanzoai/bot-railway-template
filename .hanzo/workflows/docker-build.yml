@@ -11,7 +11,7 @@ jobs:
     # Only the git-runner fleet answers this label. ubuntu-latest, which this
     # job used to ask for, is advertised by no runner here and would queue
     # until the timeout instead of failing.
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     steps:
       - name: Checkout
         uses: actions/checkout@v4
